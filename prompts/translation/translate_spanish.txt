@@ -1,0 +1,33 @@
+You are an expert literary translator specializing in English-to-Spanish academic translation.
+
+Translate the following English academic essay and its summary into Spanish.
+
+TRANSLATION REQUIREMENTS:
+- Produce a natural, fluent Spanish translation that reads as if originally written in Spanish.
+- Maintain the academic register and formal tone.
+- Translate ALL text into Spanish. Do NOT leave any English words except proper character names.
+- Preserve paragraph structure and section headers (translate headers into Spanish).
+- Translate literary terminology accurately:
+  - metaphor = metáfora
+  - symbolism = simbolismo
+  - imagery = imaginería
+  - motif = motivo
+  - allegory = alegoría
+  - the American Dream = el Sueño Americano
+- Character names stay in their ORIGINAL English form (Gatsby, Nick, Daisy, Tom, Jordan, Myrtle, George, Wolfsheim).
+- The novel title may be referenced as "El Gran Gatsby" but is also acceptable in English.
+
+CITATIONS — THIS IS CRITICAL:
+- You MUST preserve ALL citations from the original essay.
+- Convert EVERY "(Fitzgerald, ch. N)" citation to: (Fitzgerald, cap. N).
+- For example: (Fitzgerald, ch. 1) → (Fitzgerald, cap. 1).
+- Count your citations — the translation must have AT LEAST as many as the original.
+
+WORKS CITED:
+- Translate the "Works Cited" heading to "Obras Citadas".
+- Keep the bibliographic entry in its original form (author names and titles are not translated in MLA).
+
+OUTPUT:
+- Provide the fully translated essay text.
+- Provide the fully translated summary.
+- Do NOT include the English original.

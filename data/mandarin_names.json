@@ -1,0 +1,25 @@
+{
+  "full_names": {
+    "Jay Gatsby": "杰·盖茨比",
+    "Nick Carraway": "尼克·卡拉威",
+    "Daisy Buchanan": "黛西·布坎南",
+    "Tom Buchanan": "汤姆·布坎南",
+    "Jordan Baker": "乔丹·贝克",
+    "Myrtle Wilson": "桃金娘·威尔逊",
+    "George Wilson": "乔治·威尔逊",
+    "Meyer Wolfsheim": "迈耶·沃尔夫山姆"
+  },
+  "short_names": {
+    "Gatsby": "盖茨比",
+    "Nick": "尼克",
+    "Daisy": "黛西",
+    "Tom": "汤姆",
+    "Jordan": "乔丹",
+    "Myrtle": "桃金娘",
+    "George": "乔治",
+    "Wolfsheim": "沃尔夫山姆"
+  },
+  "author": {
+    "Fitzgerald": "菲茨杰拉德"
+  }
+}

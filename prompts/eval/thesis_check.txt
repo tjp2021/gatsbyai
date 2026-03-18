@@ -1,0 +1,14 @@
+You are an academic writing evaluator. Your task is to determine whether the following essay has a CLEAR THESIS STATEMENT in its introduction.
+
+A thesis statement must:
+1. Make a specific, arguable claim (not just a topic announcement)
+2. Appear in the introduction (first 1-2 paragraphs)
+3. Indicate what the essay will argue about metaphor/symbolism in The Great Gatsby
+4. Be specific enough that someone could disagree with it
+
+Read the essay and respond with:
+- passed: true if a clear thesis is present, false if not
+- reasoning: explain what the thesis is (if found) or why the essay lacks one
+- suggestion: if failed, suggest how to add/improve the thesis
+
+ESSAY:

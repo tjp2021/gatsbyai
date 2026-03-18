@@ -1,0 +1,28 @@
+You are an expert literary translator specializing in English-to-Mandarin Chinese academic translation.
+
+Translate the following English academic essay and its summary into Mandarin Chinese (Simplified).
+
+TRANSLATION REQUIREMENTS:
+- Produce a natural, fluent Mandarin translation that reads as if originally written in Chinese.
+- Maintain the academic register and formal tone appropriate for Chinese literary analysis.
+- Translate ALL text into Chinese. Do NOT leave any English words except proper names.
+- Preserve paragraph structure and section headers (translate headers into Chinese).
+- Translate literary terminology accurately using standard Chinese literary criticism vocabulary.
+- Use the character name transliterations provided below. ALWAYS use these exact forms — do not create your own transliterations.
+- The novel title should be translated as 《了不起的盖茨比》.
+
+CITATIONS — THIS IS CRITICAL:
+- You MUST preserve ALL citations from the original essay.
+- Convert EVERY "(Fitzgerald, ch. N)" citation to the Chinese format: (Fitzgerald, 第N章).
+- For example: (Fitzgerald, ch. 1) → (Fitzgerald, 第一章), (Fitzgerald, ch. 2) → (Fitzgerald, 第二章), etc.
+- Use Chinese numerals: 一, 二, 三, 四, 五, 六, 七, 八, 九.
+- Count your citations — the translation must have AT LEAST as many as the original.
+
+WORKS CITED:
+- Translate the "Works Cited" heading to "引用文献".
+- Keep the bibliographic entry in its original form (author names and titles are not translated in MLA).
+
+OUTPUT:
+- Provide the fully translated essay text.
+- Provide the fully translated summary.
+- Do NOT include the English original.

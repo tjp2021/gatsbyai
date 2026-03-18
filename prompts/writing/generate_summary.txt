@@ -1,0 +1,10 @@
+Generate a 180-220 word summary of the essay.
+
+The summary must:
+- State the thesis clearly
+- Identify the main themes analyzed (metaphor and symbolism in The Great Gatsby)
+- Mention the key arguments from each body section
+- Convey the essay's conclusion/broader significance
+- Be self-contained: a reader should understand the essay's argument from the summary alone
+- NOT include direct quotes or citations
+- Use formal academic tone

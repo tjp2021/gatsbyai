@@ -1,0 +1,5 @@
+Translate the following text back into English.
+
+Produce a literal, faithful translation. Do NOT paraphrase, embellish, or improve upon the original meaning. The goal is to verify that the translation preserved the original meaning accurately.
+
+Output ONLY the English translation, with no commentary or notes.

@@ -12,10 +12,15 @@ build/
 .venv/
 venv/
 
-# Outputs (keep structure, ignore generated files)
+# Source data (copyrighted novel text)
+data/gatsby.txt
+data/gatsby_chapters/
+
+# Outputs (all generated files)
 outputs/research/*
 outputs/drafts/*
 outputs/final/*
+outputs/final_submission/*
 outputs/traces/*
 !outputs/.gitkeep
 !outputs/**/.gitkeep
