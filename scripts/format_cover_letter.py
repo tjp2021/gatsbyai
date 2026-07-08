@@ -1,5 +1,7 @@
 """Generate cover letter as formatted DOCX — proper business letter."""
 
+import os
+
 from docx import Document
 from docx.shared import Pt, Inches
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -59,7 +61,9 @@ def create_cover_letter(docx_path):
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
     # Contact info, centered
-    p = add_line('Austin, TX | [email removed] | [phone removed] | linkedin.com/in/timothyyjoo')
+    # Contact details come from env so they never live in source control.
+    contact = os.environ.get('COVER_LETTER_CONTACT', 'Austin, TX | linkedin.com/in/timothyyjoo')
+    p = add_line(contact)
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
 
     # Spacer after header
